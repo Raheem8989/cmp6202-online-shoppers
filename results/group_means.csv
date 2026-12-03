@@ -1,0 +1,11 @@
+,Mean (no purchase),Mean (purchase)
+Administrative,2.148,3.394
+Administrative_Duration,76.097,115.273
+Informational,0.463,0.768
+Informational_Duration,30.908,56.774
+ProductRelated,29.254,47.478
+ProductRelated_Duration,1089.593,1842.507
+BounceRates,0.023,0.005
+ExitRates,0.046,0.02
+PageValues,1.984,27.334
+SpecialDay,0.07,0.022

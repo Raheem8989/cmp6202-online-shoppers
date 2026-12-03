@@ -1,0 +1,3 @@
+Model,CV accuracy (mean),CV accuracy (std),CV precision (mean),CV precision (std),CV recall (mean),CV recall (std),CV f1 (mean),CV f1 (std),CV roc_auc (mean),CV roc_auc (std),CV pr_auc (mean),CV pr_auc (std),Train-set F1
+Logistic Regression,0.8765,0.0047,0.5773,0.0139,0.7877,0.0266,0.6659,0.0097,0.9165,0.0069,0.6683,0.0195,0.6692
+Random Forest,0.8829,0.0039,0.5961,0.0131,0.7818,0.0221,0.6761,0.0083,0.928,0.0044,0.7327,0.0193,0.7817

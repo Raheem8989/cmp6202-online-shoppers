@@ -1,0 +1,9 @@
+param_model__C,param_model__class_weight,mean_train_score,mean_test_score,std_test_score
+0.01,balanced,0.6683,0.6659,0.0097
+0.1,balanced,0.6623,0.653,0.0158
+1.0,balanced,0.6578,0.6472,0.0142
+10.0,balanced,0.6573,0.6462,0.0125
+1.0,,0.627,0.6163,0.0235
+0.1,,0.6244,0.616,0.021
+10.0,,0.6293,0.6156,0.0225
+0.01,,0.6033,0.5975,0.0261
